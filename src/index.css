@@ -327,36 +327,73 @@ a {
   margin-top: 38px;
 }
 
+/* NVIDIA member badge: original RGB SVG, clear space and subordinate brand sizing. */
 .hero__membership {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 24px;
   margin: 22px 0 0;
+  padding-block: 14px;
+}
+
+.hero__membership-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 100%;
+}
+
+.hero__membership-brand .brand__mark {
+  flex: 0 0 60px;
+  width: 60px;
+  height: 60px;
+}
+
+.hero__membership-brand .brand__mark::after {
+  top: 5px;
+  right: 5px;
+  width: 10px;
+  height: 10px;
+}
+
+.hero__membership-brand .brand__mark span {
+  width: 15px;
+  height: 15px;
+}
+
+.hero__membership-wordmark {
+  color: var(--ice);
+  font-size: 1.15rem;
+  font-weight: 680;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 .hero__membership a {
-  display: inline-flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px 12px;
+  display: inline-block;
+  width: 160px;
   max-width: 100%;
-  padding: 10px 14px;
-  border: 1px solid var(--border-bright);
-  color: var(--ice);
-  font-size: 0.82rem;
-  font-weight: 600;
-  text-decoration: none;
+  flex: 0 0 auto;
+  vertical-align: middle;
 }
 
-.hero__membership a:hover,
 .hero__membership a:focus-visible {
-  border-color: var(--teal);
-  text-decoration: underline;
+  outline: 2px solid var(--teal);
+  outline-offset: 3px;
 }
 
-.hero__membership span {
-  color: var(--teal);
-  font-family: 'Geist Mono', monospace;
-  font-size: 0.66rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+.hero__membership img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.membership-legal {
+  padding-block: 24px;
+  color: var(--steel);
+  font-size: 0.75rem;
+  line-height: 1.6;
 }
 
 .hero__scope {

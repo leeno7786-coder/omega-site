@@ -5,9 +5,13 @@ import Hero from './Hero';
 describe('Hero', () => {
   it('shows NVIDIA Inception program membership with an official program link', () => {
     render(<Hero />);
-    expect(screen.getByRole('link', { name: 'Program member NVIDIA Inception' })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: 'NVIDIA Inception program member' })).toHaveAttribute(
       'href',
       'https://www.nvidia.com/en-us/startups/',
+    );
+    expect(screen.getByRole('img', { name: 'NVIDIA Inception program member' })).toHaveAttribute(
+      'src',
+      '/brand/nvidia-inception-program-badge.svg',
     );
   });
 

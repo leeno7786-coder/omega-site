@@ -3,6 +3,13 @@ import { describe, expect, it } from 'vitest';
 import Home from './Home';
 
 describe('Home', () => {
+  it('includes the required NVIDIA trademark attribution', () => {
+    const { getByRole } = render(<Home />);
+    expect(getByRole('contentinfo')).toHaveTextContent(
+      '© 2025 NVIDIA, the NVIDIA logo, and NVIDIA Inception are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries.',
+    );
+  });
+
   it('places selected systems after flagship proof and before the process', () => {
     const { container } = render(<Home />);
     const proof = container.querySelector('#proof');

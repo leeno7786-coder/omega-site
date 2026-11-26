@@ -20,12 +20,21 @@ export default function Hero() {
           <a className="button button--primary" href="#project-inquiry">{HERO_CONTENT.primaryAction}</a>
           <a className="button button--secondary" href="/omega-3/">{HERO_CONTENT.secondaryAction}</a>
         </div>
-        <p className="hero__membership">
-          <a href="https://www.nvidia.com/en-us/startups/" aria-label="Program member NVIDIA Inception">
-            <span>Program member</span>
-            NVIDIA Inception
+        <div className="hero__membership">
+          <span className="hero__membership-brand">
+            <span className="brand__mark" aria-hidden="true"><span /></span>
+            <span className="hero__membership-wordmark">Omega AI LLC</span>
+          </span>
+          <a href="https://www.nvidia.com/en-us/startups/">
+            <img
+              src="/brand/nvidia-inception-program-badge.svg"
+              alt="NVIDIA Inception program member"
+              width={500}
+              height={216}
+              decoding="async"
+            />
           </a>
-        </p>
+        </div>
         <p className="hero__scope">
           <span>AI research</span>
           <span>Software</span>

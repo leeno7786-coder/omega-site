@@ -27,6 +27,9 @@ export default function Home() {
         <CompanyOverview />
         <ProjectInquiryForm />
       </main>
+      <footer className="content-shell membership-legal">
+        <p>© 2025 NVIDIA, the NVIDIA logo, and NVIDIA Inception are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries.</p>
+      </footer>
     </div>
   );
 }
