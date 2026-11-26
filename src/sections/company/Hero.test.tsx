@@ -3,6 +3,14 @@ import { describe, expect, it } from 'vitest';
 import Hero from './Hero';
 
 describe('Hero', () => {
+  it('shows NVIDIA Inception program membership with an official program link', () => {
+    render(<Hero />);
+    expect(screen.getByRole('link', { name: 'Program member NVIDIA Inception' })).toHaveAttribute(
+      'href',
+      'https://www.nvidia.com/en-us/startups/',
+    );
+  });
+
   it('leads with metacognitive AI and broadens the company offering', () => {
     render(<Hero />);
     expect(screen.getByRole('heading', { level: 1, name: /think beyond the prompt/i })).toBeVisible();
