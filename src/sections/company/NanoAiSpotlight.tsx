@@ -12,6 +12,30 @@ export default function NanoAiSpotlight() {
           <p className="eyebrow nano-apps__eyebrow">{content.eyebrow}</p>
           <h2 id="nanoai-launch-title">{content.title}</h2>
           <p className="nano-apps__lede">{content.description}</p>
+          <div className="nano-apps__product-hunt">
+            <h3>NanoAI on Product Hunt</h3>
+            <p className="nano-apps__slogan">Stop learning software. Start talking to it.</p>
+            <p className="nano-apps__launch-date">
+              Launch date: <time dateTime="2026-12-01T00:00:00-08:00">December 1, 2026 · midnight PST / 2 AM CST</time>
+            </p>
+            <a
+              className="nano-apps__product-hunt-link"
+              href="https://www.producthunt.com/products/nanoai-2?launch=nanoai-2"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1337002&theme=dark"
+                alt="NanoAI on Product Hunt"
+                width={250}
+                height={54}
+                loading="lazy"
+                decoding="async"
+              />
+              <span>Discover NanoAI on Product Hunt <span aria-hidden="true">↗</span></span>
+            </a>
+            <p className="nano-apps__live-slogan">If you can ask for help, you can use Nano Live. It's that simple.</p>
+          </div>
           <ol className="nano-apps__steps" aria-label="How to start with NanoAI">
             {content.steps.map((step, index) => (
               <li key={step.title}>

@@ -2863,6 +2863,13 @@ a {
 .nano-apps__eyebrow { color: var(--teal); }
 .nano-apps h2 { margin: 20px 0 0; color: var(--ice); font-size: clamp(2.2rem, 4.2vw, 3.6rem); font-weight: 500; letter-spacing: -0.05em; line-height: 1.02; }
 .nano-apps__lede { margin: 22px 0 0; color: #a9bbc4; font-size: 1.05rem; line-height: 1.7; }
+.nano-apps__product-hunt { margin-top: 28px; padding: 20px; border: 1px solid var(--border-bright); background: var(--obsidian); }
+.nano-apps__product-hunt h3 { margin: 0; color: var(--teal); font-size: 1.1rem; font-weight: 600; }
+.nano-apps__slogan { margin: 12px 0 0; color: var(--ice); font-size: 1.05rem; line-height: 1.5; }
+.nano-apps__launch-date, .nano-apps__live-slogan { margin: 12px 0 0; color: #a9bbc4; font-size: 0.82rem; line-height: 1.6; }
+.nano-apps__product-hunt-link { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; width: fit-content; max-width: 100%; margin-top: 20px; color: var(--teal); font-size: 0.8rem; line-height: 1.5; }
+.nano-apps__product-hunt-link img { display: block; width: 250px; max-width: 100%; height: auto; }
+.nano-apps__product-hunt-link:hover { color: #84f2e1; }
 .nano-apps__steps { display: grid; gap: 14px; margin: 32px 0 0; padding: 0; list-style: none; }
 .nano-apps__steps li { display: grid; grid-template-columns: 34px 1fr; gap: 12px; color: #a9bbc4; line-height: 1.55; }
 .nano-apps__steps strong { display: block; color: var(--ice); font-weight: 600; }
