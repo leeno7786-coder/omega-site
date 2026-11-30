@@ -4,10 +4,10 @@ import Home from './Home';
 
 describe('Home', () => {
   it('includes the required NVIDIA trademark attribution', () => {
-    const { getByRole } = render(<Home />);
-    expect(getByRole('contentinfo')).toHaveTextContent(
+    const { getByText } = render(<Home />);
+    expect(getByText(
       '© 2025 NVIDIA, the NVIDIA logo, and NVIDIA Inception are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries.',
-    );
+    )).toBeVisible();
   });
 
   it('places selected systems after flagship proof and before the process', () => {

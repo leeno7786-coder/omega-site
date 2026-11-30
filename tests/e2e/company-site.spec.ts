@@ -46,7 +46,6 @@ test('proof page keeps private repositories internal and public repositories ext
   await page.goto('/omega-3/');
 
   for (const link of [
-    page.getByRole('link', { name: /Private engineering repository Omega 3\.0/ }),
     page.getByRole('link', { name: /Private engineering repository Omega Memory MCP/ }),
   ]) {
     await expect(link).toHaveAttribute('href', '/#project-inquiry');
@@ -55,6 +54,7 @@ test('proof page keeps private repositories internal and public repositories ext
   }
 
   for (const { name, href } of [
+    { name: /Public repository Omega 3\.0/, href: 'https://github.com/leeno7786-coder/omega3-research-archive' },
     { name: /Public repository NanoAgent/, href: 'https://github.com/leeno7786-coder/nanoagent' },
     { name: /Public repository Omega NPU Runtime/, href: 'https://github.com/leeno7786-coder/Omega-NPU-Runtime' },
   ]) {
