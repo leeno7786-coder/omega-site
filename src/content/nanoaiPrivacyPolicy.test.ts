@@ -43,11 +43,11 @@ describe("NanoAI privacy policy", () => {
       "https://cloud.omega-dev.uk/privacy",
       "the PCs you link",
       "never its content, and are deleted after 30 days",
-      "Clerk",
+      "Microsoft Entra External ID",
       "Stripe",
       "mailto:nanoai@omega2ai.com",
     ]) expect(text).toContain(required);
-    for (const outdated of ["Nano Cloud keeps your account email and daily usage counts", "noahlee@omega2ai.com"]) expect(text).not.toContain(outdated);
+    for (const outdated of ["Nano Cloud keeps your account email and daily usage counts", "noahlee@omega2ai.com", "Clerk"]) expect(text).not.toContain(outdated);
   });
 
   it("is linked from the NanoAI page and the company policy", () => {
